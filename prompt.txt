@@ -1,0 +1,25 @@
+Przygotuj analityczną rubrykę oceniania indywidualnego projektu programistycznego dla studentów informatyki. 
+
+Zadanie polega na opracowaniu programu w języku Python, który wczytuje pomiary temperatury z pliku CSV, pomija niepoprawne wartości, oblicza podstawowe statystyki i zapisuje podsumowanie do pliku tekstowego. 
+
+Uwzględnij pięć kryteriów oceny: 
+
+poprawność funkcjonalna programu – 30%, 
+
+przetwarzanie i walidacja danych – 20%, 
+
+struktura i czytelność kodu – 20%, 
+
+obsługa wyjątków – 15%, 
+
+testowanie programu – 15%. 
+
+Zastosuj cztery poziomy osiągnięć: zaawansowany, dobry, podstawowy i niewystarczający. 
+
+Dla każdego kryterium i poziomu przygotuj konkretne, mierzalne i możliwe do zweryfikowania deskryptory. 
+
+Maksymalna punktacja wynosi 100 punktów, a próg zaliczenia 50 punktów
+
+
+
+
