@@ -1,0 +1,15 @@
+Logika pierwszego przepływu 
+
+Przepływ będzie realizował następujące operacje: 
+
+Wykrycie przesłania formularza. 
+Pobranie odpowiedzi studenta. 
+Odszukanie wybranego wydarzenia w bazie wydarzeń. 
+Pobranie limitu miejsc, terminu i lokalizacji. 
+Pobranie dotychczas potwierdzonych zgłoszeń na dane wydarzenie. 
+Obliczenie liczby zajętych miejsc. 
+Porównanie liczby zajętych miejsc z limitem. 
+Nadanie odpowiedniego statusu zgłoszenia. 
+Zapisanie zgłoszenia w rejestrze. 
+Wysłanie wiadomości do studenta. 
+Powiadomienie organizatora. 
